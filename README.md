@@ -4,6 +4,8 @@
 Small-business operations
 ## About project
 Helps small shop owner manage their inventory keep eye on their sales and expenses
+## Project Name
+FixMyStock
 ## Feature 
  - Inventory Management 
  - Sales Management 
