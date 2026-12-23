@@ -4,7 +4,7 @@
 Small-business operations
 ## About project
 Helps small shop owner manage their inventory keep eye on their sales and expenses
-## Feature --
+## Feature 
  - Inventory Management 
  - Sales Management 
  - Tracking Expenses
