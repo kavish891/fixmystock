@@ -43,3 +43,9 @@ For now the project ideas and core features have been finalized. The github repo
 ## Goal
 
 The primary goal of this project is to simplify daily business management , reduce manual record-keeping and improve efficiency . It will be developed as full-stack web application in coming 9 weeks.
+
+## Developer
+
+Kavish Raj
+
+
